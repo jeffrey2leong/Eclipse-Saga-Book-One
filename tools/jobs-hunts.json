@@ -1,0 +1,37 @@
+[
+ {
+  "out": "art/source/prop_board.png",
+  "w": 768,
+  "h": 768,
+  "seed": 571,
+  "prompt": "A single game prop for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A wooden village notice board on two thick posts with a small shingled roof, several blank parchment sheets pinned to it with iron nails, one sheet showing only a simple ink drawing of a monster's claw. The sheets carry drawings only. Seen from the front, whole object visible, standing on the ground. Only the object, on a plain pure white background. No text, no letters, no writing, no frame."
+ },
+ {
+  "out": "art/source/egg.png",
+  "w": 768,
+  "h": 768,
+  "seed": 572,
+  "prompt": "A single game prop for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A large dragon egg the size of a melon, pearly white shell with faint swirling markings of blue, red, green, gold and silver, resting in a nest of dry leaves. Seen from the front, whole object visible, standing on the ground. Only the object, on a plain pure white background. No text, no letters, no writing, no frame."
+ },
+ {
+  "out": "art/source/dragon1.png",
+  "w": 768,
+  "h": 768,
+  "seed": 573,
+  "prompt": "Full body creature design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small newly hatched baby dragon the size of a cat, pearly white scales with a soft rainbow sheen, big bright eyes, tiny wings, short horns, sitting up alertly, facing to the left. Whole body visible. Only the creature, on a plain pure white background. No text, no frame."
+ },
+ {
+  "out": "art/source/dragon2.png",
+  "w": 768,
+  "h": 768,
+  "seed": 574,
+  "prompt": "Full body creature design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A young dragon the size of a horse, pearly white scales with a rainbow sheen, strong legs, medium wings half open, curved horns, long tail, standing proudly, facing to the left. Whole body visible. Only the creature, on a plain pure white background. No text, no frame."
+ },
+ {
+  "out": "art/source/dragon3.png",
+  "w": 1024,
+  "h": 768,
+  "seed": 575,
+  "prompt": "Full body creature design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A majestic full-grown dragon, pearly white and gold scales with a rainbow sheen, huge spread wings, long horns, a mane of light along its neck, roaring with its head raised, facing to the left. Whole body visible including wings and tail. Only the creature, on a plain pure white background. No text, no frame."
+ }
+]

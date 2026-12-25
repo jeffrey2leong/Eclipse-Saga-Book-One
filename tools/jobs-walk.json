@@ -1,0 +1,65 @@
+[
+ {
+  "out": "art/source/kai_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 331,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young swordsman hero with tall spiky golden-yellow hair and blue eyes, a calm determined look, red tunic with white and gold trim, polished gold shoulder armour and chest plate, white trousers, brown leather boots, navy bracers. A long sword with a blue blade is sheathed across his back. Standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/lyra_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 332,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young woman flame mage with long auburn hair, a wide-brimmed crimson hat with a white feather, a crimson and gold robe with a short cape, brown boots. A wooden staff with an orange orb is strapped across her back. Standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/ren_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 333,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young lancer knight with short dark blue hair, steel-blue plate armour with gold trim, a dark blue cape, armoured boots. A long silver and gold spear is strapped across his back. Standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/hale.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 341,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A stern middle-aged woman gate captain with short iron-grey hair and a scar on her cheek, wearing a fur-collared dark red coat over steel mail, heavy gloves and boots, a sheathed sword at her hip. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/dorn.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 342,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A short broad old miner with a huge braided grey beard, a leather cap with a small lamp, a thick brown wool coat and a canvas apron, holding a brass weighing scale in one hand. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/ysa.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 343,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A slim young alchemist woman with short silver-blonde hair and round brass goggles pushed up on her forehead, wearing a long teal coat with many pockets and a belt of small glass bottles, holding a glowing green flask. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/merchant_full.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 344,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A cheerful travelling merchant man with a brown beard, a green cap with a white feather, a brown leather vest over a cream shirt, a fur-lined winter cloak, a big pack of goods on his back and a wide friendly grin. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/innkeeper2.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 345,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A tall thin old innkeeper man with a white moustache and kind eyes, wearing a thick knitted grey jumper, a long dark apron and a wool scarf, holding a wooden mug of hot cider that steams. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/smith2.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 346,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A strong young blacksmith woman with dark skin and black hair tied back under a red bandana, wearing a soot-stained leather apron over a sleeveless shirt, thick gloves, holding long iron tongs with a glowing piece of metal. Standing, whole body visible from head to feet, facing slightly to the left, arms a little away from the body. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ }
+]

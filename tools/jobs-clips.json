@@ -1,0 +1,63 @@
+[
+ {
+  "name": "boss_lord",
+  "bg": "art/bg_tower.png",
+  "cut": "art/lord_cut.png",
+  "share": 0.92,
+  "x": 0.5,
+  "prompt": "A horned sorcerer king in black and gold robes floats at the top of a dark tower under a black sun with a ring of white fire. The four coloured flames in his hands flicker and burn, his long robes and cape billow slowly, violet storm clouds roll across the sky, the ring of fire around the black sun shimmers. He stays in place."
+ },
+ {
+  "name": "boss_vega",
+  "bg": "art/bg_peaks.png",
+  "prompt": "A snowy mountain summit with a stone path between dark rocks. Wind blows fine snow across the scene from right to left, thin clouds drift past the peaks, light shifts gently on the snow."
+ },
+ {
+  "name": "boss_warden",
+  "bg": "art/bg_forest.png",
+  "cut": "art/warden_cut.png",
+  "share": 0.9,
+  "x": 0.55,
+  "prompt": "A giant stag-headed tree creature with burning antlers stands in a dark forest. The flames on its antlers flicker and burn, glowing embers and sparks drift upward, leaves on its body rustle, smoke rises, firelight flickers on the trees. It stays in place."
+ },
+ {
+  "name": "boss_drake",
+  "bg": "art/bg_ruins.png",
+  "cut": "art/drake_cut.png",
+  "share": 0.72,
+  "x": 0.58,
+  "prompt": "A heavy armoured red dragon stands among ancient ruins by the sea. Smoke and glowing embers rise from its jaws, its chest glows and dims as it breathes, its tail sways slowly, waves move on the sea behind and clouds drift. It stays in place."
+ },
+ {
+  "name": "kai_final",
+  "bg": "art/bg_shrine.png",
+  "cut": "art/kai_final_cut.png",
+  "share": 0.9,
+  "x": 0.5,
+  "glow": "235,235,255",
+  "prompt": "An anime warrior with spiky silver-white hair stands in a battle stance holding a glowing rainbow-edged sword inside an ancient shrine. An aura of five colours, blue, red, green, yellow and white, swirls and rises around him like flames, his hair and coat wave, light pulses on the stone pillars. He stays in place."
+ },
+ {
+  "name": "kai_form2",
+  "bg": "art/bg_shrine.png",
+  "cut": "art/kai2_cut.png",
+  "share": 0.9,
+  "x": 0.5,
+  "glow": "120,235,140",
+  "prompt": "An anime swordsman with spiky blond hair stands in a battle stance holding a glowing blue sword inside an ancient shrine. A soft green light rises around him, green leaves swirl in the air, his hair and coat wave gently, shafts of light from the roof shimmer. He stays in place."
+ },
+ {
+  "name": "kai_form3",
+  "bg": "art/bg_shrine.png",
+  "cut": "art/kai2_cut.png",
+  "share": 0.9,
+  "x": 0.5,
+  "glow": "225,170,90",
+  "prompt": "An anime swordsman with spiky blond hair stands in a battle stance holding a glowing blue sword inside an ancient shrine. A warm amber light rises around him, small stones and dust float up from the floor, his hair and coat wave gently, shafts of light from the roof shimmer. He stays in place."
+ },
+ {
+  "name": "tidewatch",
+  "bg": "art/bg_tidewatch.png",
+  "prompt": "A sunny fishing village square by the sea. Gentle waves roll in the harbour, small boats rock on the water, hanging nets and cloth sway in the breeze, clouds drift slowly, the lantern swings slightly."
+ }
+]

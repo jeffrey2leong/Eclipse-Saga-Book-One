@@ -1,0 +1,18 @@
+[
+ {
+  "out": "art/source/lyra_walk_back.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 361,
+  "ref": "art/source/lyra_walk.png",
+  "prompt": "The same character in the same standing pose and same art style, but seen from directly behind: back view. We see the back of her wide-brimmed crimson hat with the white feather, her long auburn hair falling down her back, the back of the crimson and gold robe and short cape, the wooden staff with the orange orb strapped across her back, and her brown boots from behind. The face is not visible. Whole body from head to boots, plain pure white background, no text."
+ },
+ {
+  "out": "art/source/ren_walk_back.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 362,
+  "ref": "art/source/ren_walk.png",
+  "prompt": "The same character in the same standing pose and same art style, but seen from directly behind: back view. We see the back of his short dark blue hair, the back of the steel-blue plate armour with gold trim, the long dark blue cape hanging down his back, the silver and gold spear strapped across his back, and his armoured boots from behind. The face is not visible. Whole body from head to boots, plain pure white background, no text."
+ }
+]

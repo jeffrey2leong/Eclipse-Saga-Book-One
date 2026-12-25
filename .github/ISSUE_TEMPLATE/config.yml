@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem privately
+    url: https://github.com/jeffrey2leong/Eclipse-Saga-Book-One/security/advisories/new
+    about: Please do not report security problems in a public issue.
+  - name: How to play, the story and the characters
+    url: https://github.com/jeffrey2leong/Games/wiki
+    about: The wiki answers most questions about the game.

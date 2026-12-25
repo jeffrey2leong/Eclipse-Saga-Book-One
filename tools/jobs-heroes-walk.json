@@ -1,0 +1,23 @@
+[
+ {
+  "out": "art/source/kai_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 331,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young swordsman hero with tall spiky golden-yellow hair and blue eyes, a calm determined look, red tunic with white and gold trim, polished gold shoulder armour and chest plate, white trousers, brown leather boots, navy bracers. A long sword with a blue blade is sheathed across his back. Standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/lyra_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 332,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young woman flame mage with long auburn hair, a wide-brimmed crimson hat with a white feather, a crimson and gold robe with a short cape, brown boots. A wooden staff with an orange orb is strapped across her back. Standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ },
+ {
+  "out": "art/source/ren_walk.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 333,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. An original young lancer knight with short dark blue hair, steel-blue plate armour with gold trim, a dark blue cape, armoured boots. A long silver and gold spear is strapped across his back. Standing upright and relaxed, facing the viewer, feet slightly apart, both arms hanging down a little away from the body with open empty hands. Whole body visible from head to boots, plain pure white background, no text, single character."
+ }
+]

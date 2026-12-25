@@ -1,0 +1,6 @@
+[
+  {"out": "art/source/elder.png", "w": 768, "h": 768, "seed": 231,
+   "prompt": "Head and shoulders character portrait in a painted Japanese RPG style, semi-realistic anime fantasy illustration with clean shading and rich colours. A kind old village elder woman with white hair tied in a bun, a gentle wrinkled smiling face, a blue shawl fastened with a golden seashell brooch. She faces slightly to the left. Only the character, on a plain pure white background. No text, no letters, no speech bubble, no dialogue box, no frame, no border, no interface."},
+  {"out": "art/source/merchant.png", "w": 768, "h": 768, "seed": 232,
+   "prompt": "Head and shoulders character portrait in a painted Japanese RPG style, semi-realistic anime fantasy illustration with clean shading and rich colours. A cheerful travelling merchant man with a brown beard, a green cap with a white feather, a brown leather vest over a cream shirt, and a big friendly grin. He faces slightly to the left. Only the character, on a plain pure white background. No text, no letters, no speech bubble, no dialogue box, no frame, no border, no interface."}
+]

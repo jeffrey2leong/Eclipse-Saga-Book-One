@@ -1,0 +1,135 @@
+[
+ {
+  "out": "art/source/item_potion.png",
+  "w": 640,
+  "h": 640,
+  "seed": 700,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small round glass bottle with a cork, filled with glowing red healing liquid, a leather tag tied to its neck. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_ether.png",
+  "w": 640,
+  "h": 640,
+  "seed": 701,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A slim tall crystal vial with a silver cap, filled with glowing blue liquid that swirls like mist. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_revive.png",
+  "w": 640,
+  "h": 640,
+  "seed": 702,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A single large green leaf with golden veins that glow softly, a drop of dew on it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_elixir.png",
+  "w": 640,
+  "h": 640,
+  "seed": 703,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. An ornate golden flask with a jewelled stopper, filled with shining rainbow liquid. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_antidote.png",
+  "w": 640,
+  "h": 640,
+  "seed": 704,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small green glass bottle with a wax seal, a sprig of herb tied to it with string. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_remedy.png",
+  "w": 640,
+  "h": 640,
+  "seed": 705,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A small white porcelain jar with a blue lid and a painted flower, wisps of pale steam rising. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_tideblade.png",
+  "w": 640,
+  "h": 640,
+  "seed": 706,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A straight one-handed sword with a bright blue blade like flowing water, a silver crossguard shaped like a wave, blue cord on the grip. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_dawnbreaker.png",
+  "w": 640,
+  "h": 640,
+  "seed": 707,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A legendary long sword with a blade of pale gold light the colour of sunrise, a guard shaped like a rising sun with rays, white and gold grip. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_emberstaff.png",
+  "w": 640,
+  "h": 640,
+  "seed": 708,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A wooden mage staff with a glowing red orb held in a claw of dark iron at its top, small embers floating around the orb. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_phoenixheart.png",
+  "w": 640,
+  "h": 640,
+  "seed": 709,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A legendary mage staff of red-gold metal, its head shaped like a phoenix with spread wings holding a burning heart-shaped crystal. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_guardspear.png",
+  "w": 640,
+  "h": 640,
+  "seed": 710,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A soldier's steel spear with a leaf-shaped blade and a dark wooden shaft, a blue ribbon tied below the blade. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_skyspear.png",
+  "w": 640,
+  "h": 640,
+  "seed": 711,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A legendary long lance of silver and sky-blue metal, its blade crackling with small lightning, feathered wings on the socket. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_armour.png",
+  "w": 640,
+  "h": 640,
+  "seed": 712,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A knight's breastplate made of green dragon scales edged with gold, with shoulder guards. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_boots.png",
+  "w": 640,
+  "h": 640,
+  "seed": 713,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A pair of light leather boots with small white feathered wings at the ankles and silver buckles. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_charm.png",
+  "w": 640,
+  "h": 640,
+  "seed": 714,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A round golden amulet on a chain with a blue shield-shaped gem in its centre. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_suncrest.png",
+  "w": 640,
+  "h": 640,
+  "seed": 715,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A radiant golden crest in the shape of the sun with many rays, a bright white gem in the centre, glowing. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_rune.png",
+  "w": 640,
+  "h": 640,
+  "seed": 716,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A flat dark rune stone with a simple glowing orange flame symbol carved into it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_scale.png",
+  "w": 640,
+  "h": 640,
+  "seed": 717,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. Three shining green and gold dragon scales lying together, overlapping. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_crest.png",
+  "w": 640,
+  "h": 640,
+  "seed": 718,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. An ancient round stone medallion, cracked, with a simple sword shape pressed into it, moss in the cracks, beside it a small dark metal seal ring with a purple gem. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no frame, no hands, no people."
+ }
+]

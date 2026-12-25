@@ -1,0 +1,30 @@
+[
+ {
+  "out": "art/source/item_hipotion.png",
+  "w": 640,
+  "h": 640,
+  "seed": 760,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A tall elegant glass bottle with a silver stopper, filled with bright glowing crimson healing liquid, a small silver band around its neck. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_megapotion.png",
+  "w": 640,
+  "h": 640,
+  "seed": 761,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A large round flask of thick glass in a gold wire cage with a gold stopper, filled with brilliant glowing red liquid with sparkles. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_hiether.png",
+  "w": 640,
+  "h": 640,
+  "seed": 762,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A tall faceted crystal vial with a gold cap, filled with deep glowing blue liquid and tiny stars. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ },
+ {
+  "out": "art/source/item_kicrystal.png",
+  "w": 640,
+  "h": 640,
+  "seed": 763,
+  "prompt": "A single game item icon for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A single large glowing golden yellow crystal shard with sharp facets, bright light inside it, small sparks around it. Whole object visible, centred, seen slightly from above. Only the object, on a plain pure white background. No text, no letters, no writing, no label, no tag, no frame, no hands, no people."
+ }
+]

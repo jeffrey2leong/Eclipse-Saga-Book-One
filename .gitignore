@@ -1,0 +1,16 @@
+# local tool settings
+.claude/
+# working files
+*.log
+_packs/
+__pycache__/
+Thumbs.db
+desktop.ini
+saves/
+*.exe
+review/
+# local files
+CLAUDE.md
+claude-rules/
+art/source/
+tools/*-notes.md

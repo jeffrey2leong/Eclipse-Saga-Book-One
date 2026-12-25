@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eclipse Saga, Book One: The Black Sun</title>
+<meta name="description" content="Eclipse Saga, Book One: The Black Sun. A free turn-based fantasy RPG in the browser, with a spoken story, 3D battles and questions on cybersecurity, maths and science. Nothing to install.">
+<link rel="icon" href="icon.ico">
+<style>
+  html,body{margin:0;height:100%;background:#05070f;overflow:hidden;font-family:Verdana,Arial,sans-serif;color:#fff;user-select:none}
+  #stage{position:absolute;width:960px;height:540px;transform-origin:0 0;overflow:hidden}
+  canvas{position:absolute;left:0;top:0}
+  .win{position:absolute;background:linear-gradient(180deg,rgba(28,48,140,.92),rgba(8,14,60,.95));border:1px solid #dfe6ff;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.5);font-size:12px;padding:6px 8px;box-sizing:border-box}
+  button{font:inherit;font-size:12px;color:#fff;background:linear-gradient(180deg,#3a58c8,#14206a);border:1px solid #dfe6ff;border-radius:5px;padding:5px 10px;cursor:pointer;margin:0 3px 3px 0;display:block}
+  button:hover{background:linear-gradient(180deg,#5a78e8,#24308a)}
+  button:disabled{opacity:.45;cursor:default}
+  button.inline{display:inline-block}
+  button.primary,button.on{border-color:#ffe14a;color:#ffe14a}
+  .gold{color:#ffe14a}
+  .small{font-size:12px;font-weight:normal;margin-top:6px}
+  .weak{color:#7dff9a;font-weight:bold}
+  .resist{color:#ff9a8a;font-weight:bold}
+  .bar{display:inline-block;width:46px;height:7px;background:#111a44;border:1px solid #8fa0e0;border-radius:3px;vertical-align:middle;overflow:hidden}
+  .bar.od{width:34px}
+  .bar i{display:block;height:100%}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:50%;border:1px solid #fff;margin-right:2px;vertical-align:middle}
+  .orb{display:inline-block;width:9px;height:9px;border-radius:50%;border:1px solid #ffe14a;margin-right:2px;vertical-align:middle}
+  .orb.on{background:#ffe14a;box-shadow:0 0 5px #ffe14a}
+  .face{width:96px;height:96px;border:1px solid #dfe6ff;border-radius:6px;background-color:#1b2a6b;flex:none}
+
+  /* battle */
+  #battleHud{display:none}
+  #hint{left:232px;top:8px;width:620px;text-align:center;font-size:13px}
+  #banner{left:232px;top:44px;width:620px;text-align:center;font-size:19px;font-weight:bold;color:#ffe14a;letter-spacing:1px;display:none;border-color:#ffe14a}
+  #top{position:absolute;left:8px;top:8px}
+  #chartBox{left:8px;top:136px;width:150px;height:170px;text-align:center;font-size:10px;display:none}
+  #stack{right:8px;top:8px;width:74px;padding:5px}
+  .card{position:relative;border:1px solid #8fa0e0;border-radius:4px;margin:3px 0;height:46px;background-color:#1b2a6b;overflow:hidden}
+  .card.foe{border-color:#e08a8a;background-color:#5a1f1f}
+  .card.first{border:2px solid #fff;height:56px}
+  .card.gold{border-color:#ffe14a;box-shadow:0 0 8px #ffe14a}
+  .card span{position:absolute;left:0;right:0;bottom:0;font-size:9px;text-align:center;background:rgba(0,0,0,.6);padding:1px 0;color:#fff}
+  .card b{position:absolute;left:2px;top:1px;font-size:8px;color:#ffe14a;text-shadow:0 0 3px #000}
+  #menu{left:8px;bottom:8px;width:230px;height:196px}
+  #menu h4{margin:0 0 3px;font-size:12px;color:#ffe14a}
+  #menu h4 small{display:block;font-size:10px;font-weight:normal;color:#fff;opacity:.85}
+  .row{padding:1px 4px 1px 20px;position:relative;cursor:pointer;border-radius:3px;white-space:nowrap}
+  .row:hover{background:rgba(255,255,255,.15)}
+  .row:hover::before{content:"\25B6";position:absolute;left:5px}
+  .row.off{opacity:.45;cursor:default}
+  .row.off:hover{background:none}
+  .row.off:hover::before{content:""}
+  .row small{opacity:.85;font-size:10px;margin-left:6px}
+  #menu.tight .row{font-size:11.5px;line-height:15px;padding-top:0;padding-bottom:0}
+  #menu.tighter .row{font-size:11px;line-height:13.5px;padding-top:0;padding-bottom:0}
+  #menu.tighter .row small{font-size:9.5px}
+  #menu.tighter{height:212px}
+  #menu.tightest .row{font-size:10.5px;line-height:12.5px}
+  #menu.tightest .row small{font-size:9px}
+  /* the box in which a monster of Book Three asks (the battle engine is the same in all three books) */
+  #rule{left:190px;top:46px;width:580px;padding:12px 18px;font-size:14.5px;line-height:1.42;display:none;z-index:6;text-align:center;border-color:#ffe14a}
+  .glassRow button{margin:2px 3px 2px 0;font-size:12px;padding:3px 10px}
+  button.big{font-size:15px;padding:9px 14px}
+  button.big small{display:block;font-size:10.5px;color:#fff;margin-top:2px}
+  td.swapRow{font-size:13px;color:#ffe14a}
+  td.swapRow button{font-size:13px;padding:6px 16px;margin:2px 0 2px 8px}
+  .shipBtns button{width:100%;text-align:left;font-size:15px;padding:9px 14px;margin:0 0 7px}
+  .shipBtns button small{display:block;font-size:11.5px;color:#fff;margin-top:2px;font-weight:normal}
+  .row.lock{cursor:default;opacity:.5}
+  .row.lock:hover{background:none}
+  .row.lock:hover::before{content:""}
+  .row.pick,.row.pick:hover{opacity:1;background:rgba(255,225,74,.28);color:#ffe14a;font-weight:bold}
+  .row.pick::before,.row.pick:hover::before{content:"\25B6";position:absolute;left:5px}
+  #party{left:246px;bottom:8px;width:452px;height:176px}
+  #party table,#foes table{width:100%;border-collapse:collapse}
+  #party td,#foes td{padding:4px 2px;vertical-align:middle;white-space:nowrap}
+  #party{font-size:11.5px}
+  #party .bar{width:40px}
+  #party .bar.od{width:30px}
+  .act{color:#ffe14a;font-weight:bold}
+  .ko{opacity:.4}
+  #foes{right:8px;bottom:8px;width:246px;min-height:176px}
+  #foes tr{cursor:pointer}
+  #foes tr.sel td{background:rgba(255,255,255,.15)}
+  #foes td{padding:3px 4px}
+  #foes .fname{white-space:normal;line-height:1.35}
+  #foes .fhp{display:flex;align-items:center;gap:6px;margin-top:2px;font-size:11px}
+  #foes .fhp .bar{flex:1;width:auto}
+  #foes .note{font-size:10px;opacity:.9;margin-top:5px;white-space:normal;line-height:1.3}
+  .tag{font-size:8px;border:1px solid #8fa0e0;border-radius:3px;padding:0 2px;opacity:.85}
+  .tag.hot{border-color:#ff8a5a;color:#ff8a5a}
+  .tag.good{border-color:#7dd0ff;color:#bfe9ff}
+  .tag.bad{border-color:#ff9a8a;color:#ffb0a0}
+  #party tr.stt td{padding:0 2px 2px;line-height:1}
+  #over{left:310px;top:140px;width:340px;text-align:center;font-size:22px;padding:18px;display:none;z-index:5}
+  #over button{font-size:14px;margin:12px auto 0}
+
+  /* screens outside battle */
+  #screen{position:absolute;left:0;top:0;width:960px;height:540px}
+  .titleMenu{position:absolute;left:390px;top:186px;width:180px}
+  .titleMenu button{width:180px;font-size:15px;padding:8px 0;margin:0 0 7px}
+  .credit{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:11px;text-shadow:0 0 4px #000,0 0 4px #000}
+  .allBooks{position:absolute;left:12px;bottom:26px;font-size:13px;padding:6px 14px}
+  .topbar{left:8px;top:8px;right:8px;height:38px;display:flex;align-items:center;gap:16px;font-size:13px}
+  .topbar .right{margin-left:auto}
+  .topbar button{margin:0 0 0 4px}
+  .goalbar{left:8px;top:52px;font-size:13px;padding:6px 12px}
+  .side{right:24px;top:86px;width:330px;padding:14px 16px;font-size:13px;line-height:1.45}
+  .side h2{margin:0 0 6px;font-size:19px;color:#ffe14a}
+  .side p{margin:0 0 12px}
+  .side button{width:100%;font-size:14px;padding:8px 0;margin:0 0 6px}
+  .side.many button{padding:5px 0;margin:0 0 4px}      /* eight buttons (a town with a ship or a harbour, and Save): closer together, so the box stays on the screen */
+  .side.many p{margin:0 0 8px}
+  .node{position:absolute;transform:translate(-50%,-50%);cursor:pointer;text-align:center;white-space:nowrap}
+  .node i{display:block;width:20px;height:20px;margin:0 auto;border-radius:50%;background:#dfe6ff;border:3px solid #14206a;box-shadow:0 0 6px #000}
+  .node.town i{border-radius:4px;background:#7dff9a}
+  .node.boss i{background:#ff5a3a;transform:rotate(45deg);border-radius:3px}
+  .node span{display:inline-block;margin-top:3px;font-size:11px;background:rgba(8,14,60,.85);border:1px solid #dfe6ff;border-radius:4px;padding:1px 6px}
+  .node.here span{border-color:#ffe14a;color:#ffe14a}
+  .node.spot i{width:14px;height:14px;background:#ffe14a;border-radius:50%;border-width:2px}
+  .node.spot.done i{background:#8a93b8}
+  .node.spot.done span{opacity:.75}
+  .node.region i{width:30px;height:30px;background:#7dd0ff;border-radius:50%}
+  .node.region span{font-size:13px;font-weight:bold}
+  .node.region.shut{cursor:default;opacity:.6}
+  .node.region.shut i{background:#6a7090}
+  .node.region span small{display:block;font-size:10.5px;font-weight:normal;white-space:normal;max-width:210px}
+  .node.region.far i{background:#ffe14a}
+  .node.region.far.shut i{background:#6a7090}
+  .regionName{position:absolute;left:8px;top:88px;padding:4px 12px;font-size:15px;font-weight:bold;color:#ffe14a}
+  .node.goal i{animation:pulse 1s infinite alternate}
+  .node:hover i{box-shadow:0 0 12px #fff}
+  @keyframes pulse{from{box-shadow:0 0 4px #ffe14a}to{box-shadow:0 0 18px 6px #ffe14a}}
+  .mapHint{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-size:11px;text-shadow:0 0 4px #000,0 0 4px #000}
+  .skip{position:absolute;right:12px;top:12px}
+  #dlg{left:30px;bottom:18px;width:900px;min-height:124px;padding:12px 14px;display:none;cursor:pointer;font-size:15px;line-height:1.5;display:none}
+  #dlg.win{display:flex;gap:14px;align-items:flex-start}
+  #dlg .words{flex:1}
+  #dlg .words b{color:#ffe14a;font-size:15px}
+  #dlg .words p{margin:2px 0 0}
+  #dlg.tale .words p{font-style:italic;text-align:center;padding-top:16px}
+  #dlg.cine{left:110px;width:830px;bottom:4px;min-height:86px;padding:4px 160px 4px 8px;background:none;border:0;box-shadow:none;font-size:15.5px;line-height:1.42;text-shadow:0 1px 3px #000}
+  #dlg.cine .words b{letter-spacing:1.5px;text-transform:uppercase;font-size:12.5px}
+  #dlg.cine.tale .words p{padding-top:8px;text-align:center}
+  #dlg.cine small{right:8px;bottom:6px}
+  #dlg small{position:absolute;right:12px;bottom:6px;font-size:10px;opacity:.8}
+  #modal{position:absolute;left:0;top:0;width:960px;height:540px;background:rgba(2,4,20,.6);display:none;z-index:10}
+  #modal .win{left:90px;top:40px;width:780px;max-height:460px;overflow-y:auto;padding:16px 20px;font-size:13px;line-height:1.45}
+  #modal.film{background:linear-gradient(90deg, rgba(2,4,20,.82) 0, rgba(2,4,20,.74) 66%, rgba(2,4,20,.6) 100%)}
+  #modal.film .win{left:18px;top:50px;width:640px;max-height:474px;background:rgba(8,12,54,.9);border-color:#d8b24a}
+  #shopFace{position:absolute;right:6px;bottom:0;width:290px;height:500px;background-size:contain;background-repeat:no-repeat;background-position:center bottom;display:none;pointer-events:none;filter:drop-shadow(0 0 18px rgba(0,0,0,.7))}
+  #modal h2{margin:0 0 8px;font-size:20px;color:#ffe14a}
+  #modal h3{margin:14px 0 4px;font-size:15px;color:#ffe14a}
+  #modal .close{position:absolute;right:10px;top:10px}
+  #modal select{font:inherit;font-size:13px;padding:3px}
+  table.list{width:100%;border-collapse:collapse}
+  table.list td{padding:6px 8px;border-top:1px solid rgba(223,230,255,.25);vertical-align:middle}
+  table.list .btns{text-align:right;white-space:nowrap}
+  table.list .btns button{display:inline-block}
+  table.list .face{width:72px;height:72px}
+  table.list tr.sub td{border-top:0;padding-top:0}
+  .walkhint{position:absolute;left:10px;bottom:10px;padding:5px 12px;font-size:12.5px;pointer-events:none}
+  .walkbtns{position:absolute;right:10px;bottom:10px}
+  #walkName{position:absolute;display:none;padding:3px 10px;font-size:13px;font-weight:bold;color:#ffe14a;pointer-events:none;white-space:nowrap}
+  #dlg.cine.ask{min-height:96px;background:linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.86) 16%);padding-top:14px}
+  #dlg.cine .picks{margin-top:4px}
+  #dlg.cine .picks button{display:block;width:auto;background:none;border:0;box-shadow:none;color:#cfe6ff;text-align:left;font-size:15px;font-weight:normal;padding:2px 6px;margin:0;cursor:pointer;text-shadow:0 1px 3px #000}
+  #dlg.cine .picks button:hover{color:#ffe14a;background:rgba(255,225,74,.12)}
+  .answers button{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 12px;font-size:15px}
+  img.ipic{width:36px;height:36px;float:left;margin:1px 9px 1px 0}
+  td.feed{white-space:normal}
+  td.feed button{margin:2px 3px 2px 0;font-size:11.5px;padding:2px 8px}
+  table.stats td{text-align:center;border-top:0}
+  table.stats b{font-size:18px;color:#ffe14a}
+  .cols{display:flex;gap:16px}
+  .cols p{margin:0 0 8px}
+  .cols .chart{flex:none;width:150px;text-align:center;font-size:10px}
+  #toast{position:absolute;left:50%;top:96px;transform:translateX(-50%);display:none;z-index:20;background:rgba(8,14,60,.95);border:1px solid #ffe14a;border-radius:6px;padding:8px 16px;font-size:13px;max-width:640px;text-align:center}
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="c" width="960" height="540"></canvas>
+  <div id="battleHud">
+    <div id="hint" class="win"></div>
+    <div id="banner" class="win"></div>
+    <div id="top">
+      <button id="auto" onclick="toggleAuto()">AUTO BATTLE: OFF</button>
+      <button class="sndBtn" onclick="setSound(!soundOn)">SOUND: ON</button>
+      <button onclick="toggleChart()">5 elements chart</button>
+      <button id="run" onclick="doRun()">Run away</button>
+    </div>
+    <div id="chartBox" class="win"></div>
+    <div id="stack" class="win"></div>
+    <div id="menu" class="win" oncontextmenu="back();return false"></div>
+    <div id="party" class="win"></div>
+    <div id="foes" class="win"></div>
+    <div id="over" class="win"></div>
+    <div id="rule" class="win"></div>
+  </div>
+  <div id="screen"></div>
+  <div id="dlg"></div>
+  <div id="modal"><div class="win"><button class="close inline" onclick="closeModal()">Close</button><div id="modalBody"></div></div></div>
+  <div id="toast"></div>
+</div>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/cutscene.js"></script>
+<script src="js/equip.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/townwalk.js"></script>
+<script src="js/regions.js"></script>
+<script src="js/dungeon.js"></script>
+<script src="js/quests.js"></script>
+<script src="js/hunts.js"></script>
+<script src="js/dragon.js"></script>
+<script src="js/relics.js"></script>
+<script src="js/stories1.js"></script>
+<script src="js/travel.js"></script>
+<script type="importmap">{ "imports": { "three": "./js/lib/three/three.module.js", "three/addons/": "./js/lib/three/addons/" } }</script>
+<script type="module" src="js/town3d.js"></script>
+<script type="module" src="js/battle3d.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

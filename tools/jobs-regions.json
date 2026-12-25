@@ -1,0 +1,30 @@
+[
+ {
+  "out": "art/map_coast.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 401,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A sunny south-west coast. At the bottom centre a small fishing village with a harbour and boats. A coast road runs north along sandy beaches and low cliffs. To the far left a hidden rocky cove with a wrecked wooden ship. In the middle a wide beach with tide pools and scattered rocks. At the top, on a rocky headland half under the sea, a cluster of pale half-sunken stone ruins with broken columns, and inside them a small shrine glowing soft blue. Turquoise sea on the left and bottom, green hills on the right. Winding dirt paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/map_forest.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 402,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A vast dark green forest. A forest road enters from the bottom left. Glowing orange embers drift among the trees. In the lower middle a ranger camp in a clearing with tents and a campfire. To the right a burnt grove of black trees with red glowing cracks. In the centre one enormous ancient tree far taller than the rest. To the upper left a hidden pond glowing with fireflies. At the top a small stone shrine glowing soft green among roots. Misty edges. Winding dirt paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/map_peaks.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 403,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. Tall grey snowy mountains. At the lower left a mountain mining town with snowy roofs and smoking chimneys. Near it a mine entrance with wooden scaffolds and cart rails. In the middle a frozen blue lake. A steep path climbs to a high narrow pass between two peaks with an old stone watchtower. At the top right the highest summit, storm clouds around it, with a small shrine glowing silver-white. Pine trees in the valleys. Winding dirt paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ },
+ {
+  "out": "art/map_tower.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 404,
+  "prompt": "Hand-painted fantasy region map for a Japanese RPG, seen from directly above like an old illustrated atlas page, rich colours, detailed painted style, soft parchment edges. A black rocky peninsula under dark purple storm clouds. From the left edge a long narrow stone causeway crosses a dark sea toward the right. Halfway along it a ruined gatehouse. On the peninsula, cracked black ground with thin glowing red lava cracks, a field of broken statues, and a small old shrine with five tiny lights of blue, red, green, yellow and white. At the far right a single very tall dark tower with a faint violet glow at its top. Lightning in the sky. Winding dirt paths connect the places. No text, no letters, no labels, no compass words, no icons, no frame."
+ }
+]

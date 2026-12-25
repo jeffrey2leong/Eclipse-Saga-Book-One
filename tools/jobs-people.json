@@ -1,0 +1,44 @@
+[
+ {
+  "out": "art/source/bram.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 300,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A stout middle-aged harbour watchman with a short grey beard and a kind tired face, wearing a long dark blue coat with brass buttons and a leather cap, holding a lit lantern in one hand, a ring of heavy iron keys on his belt. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/mira.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 301,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A cheerful young fishmonger woman with tanned skin and brown hair under a red headscarf, wearing a white blouse with rolled sleeves and a blue apron, carrying a wicker basket of silver fish on her hip. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/sato.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 302,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A thin very old herb healer man with a long white beard and bushy white eyebrows, wearing a faded green robe with a rope belt hung with small herb pouches, leaning on a gnarled wooden walking staff. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/elder_full.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 303,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A kind old village elder woman with white hair tied in a bun and a gentle wrinkled smiling face, wearing a long cream dress and a blue shawl fastened with a golden seashell brooch, hands folded in front of her. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/innkeeper.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 304,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A warm plump innkeeper woman in her forties with rosy cheeks and auburn hair in a braid, wearing a green dress with a white apron, holding a wooden tray with a steaming teapot and cups. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ },
+ {
+  "out": "art/source/smith.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 305,
+  "prompt": "Full body character design for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours, in the style of a classic console-era Japanese fantasy RPG. A burly blacksmith man with broad shoulders, a shaved head and a thick black moustache, wearing a scorched leather apron over bare muscular arms, holding a heavy forge hammer, soot on his face. Standing, whole body visible from head to feet, facing slightly to the left. Only the character, on a plain pure white background. No text, no letters, no frame, no border, no interface."
+ }
+]

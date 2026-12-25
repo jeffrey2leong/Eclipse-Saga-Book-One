@@ -1,0 +1,17 @@
+[
+ {
+  "out": "art/source/kai_walk_back.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 351,
+  "ref": "art/source/kai_walk.png",
+  "prompt": "The same character in the same standing pose and same art style, but seen from directly behind: back view. We see the back of his spiky golden hair, the back of the gold shoulder armour, the back of the red coat with gold trim, the sheathed sword across his back, white trousers and brown boots from behind. His face is not visible. Whole body from head to boots, plain pure white background, no text."
+ },
+ {
+  "out": "art/source/kai_walk_back2.png",
+  "w": 768,
+  "h": 1024,
+  "seed": 352,
+  "prompt": "Full body character art for a Japanese RPG, detailed painted fantasy illustration with rich shading, semi-realistic anime style. Back view, seen from directly behind: an original young swordsman hero with tall spiky golden-yellow hair, red long coat with white and gold trim, polished gold shoulder armour, navy bracers, white trousers, brown leather boots. A long sword with a blue blade is sheathed across his back. Standing upright and relaxed with his back to the viewer, feet slightly apart, both arms hanging down a little away from the body. His face is not visible. Whole body visible from head to boots, plain pure white background, no text, single character."
+ }
+]

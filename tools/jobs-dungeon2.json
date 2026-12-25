@@ -1,0 +1,65 @@
+[
+ {
+  "out": "art/dg_ruins1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 541,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. A flooded hall inside half-sunken ancient ruins: pale flagstones under a film of clear shallow water, broken stone columns on both sides, shafts of sunlight falling from holes in the roof, the turquoise sea visible through a collapsed wall at the back. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_ruins2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 542,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. A deep chamber of sunken ancient ruins: a wide dry stone floor, walls carved with softly glowing blue runes, coral and seaweed growing on thick pillars, a great carved stone doorway in the far wall, blue light from pools at the sides. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_forest1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 543,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. A path through a smouldering ancient forest where giant roots arch overhead to form a natural hall: flat mossy earth floor, drifting orange embers, red glow between dark trunks, beams of hazy light. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_forest2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 544,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. The hollow inside a gigantic ancient tree, like a wooden cavern: a broad flat floor of worn wood and moss, walls of living bark with glowing green moss, hanging roots, a doorway woven of thick roots in the far wall. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_peaks1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 545,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. A wide flat rocky shelf high on a snowy mountain pass: packed snow and bare stone underfoot, old rusted mine rails and a broken cart, sheer cliffs on one side, storm clouds and distant white peaks behind. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_peaks2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 546,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. A hall carved into the summit of a mountain: a broad stone floor dusted with frost, tall iron pillars, cold silver light and flashes of lightning through high narrow slits, a heavy iron door in the far wall. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_tower1.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 547,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. The entrance hall of a dark tower: a wide polished black stone floor with faint violet runes, tall black pillars, violet flames in iron torch holders, a grand stair in shadow at the back. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/dg_tower2.png",
+  "w": 1344,
+  "h": 768,
+  "seed": 548,
+  "prompt": "Painted background for a Japanese RPG, semi-realistic anime fantasy illustration with rich colours and soft light, in the style of a classic console-era Japanese fantasy RPG. An empty, deserted, silent place with nobody in it: scenery only. Seen at eye level from inside, with a wide, bare, flat floor filling the lower half of the picture. A high round chamber in a dark tower: a broad circular floor inlaid with a five-pointed star pattern, tall arched windows showing a purple storm, a huge black door in the far wall with five small lights of blue, red, green, yellow and white. Completely empty of life: no people, no figures, no characters, no adventurers, no silhouettes, no statues of people, no creatures. No text, no letters, no signs, no interface."
+ },
+ {
+  "out": "art/source/prop_door.png",
+  "w": 768,
+  "h": 768,
+  "seed": 563,
+  "prompt": "A single game prop for a Japanese RPG, semi-realistic painted anime fantasy illustration with clean shading and rich colours. A tall sealed stone door in a stone frame, carved with softly glowing blue spiral and wave patterns, with a large round seal in its centre. Abstract patterns only, no writing, no letters, no symbols. Seen from the front, whole object visible, standing on the ground. Only the object, on a plain pure white background. No text, no letters, no frame."
+ }
+]
