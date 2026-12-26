@@ -354,6 +354,11 @@ const Travel = {
     if (this.off() || !own || !own.done || !this.present(n) || (own.saved.state && own.saved.state.solo) || (typeof TEST_TOOLS !== 'undefined' && TEST_TOOLS)) return '';     // the test title (local only) has two more buttons already
     return '<button class="primary" style="font-size:13.5px" onclick="Travel.fromTitle(' + n + ')">Continue in ' + this.name(n) + '</button>';
   },
+  /* the title screen: one quiet link to the main page on GitHub; when this book is finished it asks for a star */
+  gitLine() {
+    const own = (this.seen[this.me()] || []).find(x => x.slot === 'auto'), done = !!(own && own.done);
+    return ' &middot; <a href="https://github.com/jeffrey2leong/Games" target="_blank" rel="noopener">' + (done ? 'Enjoyed it? A star on GitHub is appreciated' : 'Source and more games on GitHub') + '</a>';
+  },
   async fromTitle(n) { const p = parseSave(await Store.get('auto')); if (!p || this.busy) return; G = p.state; this.go(n); },
   /* the box at the end of a book: the same button */
   endButton() {

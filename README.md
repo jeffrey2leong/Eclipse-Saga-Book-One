@@ -11,7 +11,7 @@ No install, no account, no cost. Click and play.
 
 <a href="https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/"><img src="https://img.shields.io/badge/PLAY%20BOOK%20ONE-in%20your%20browser-ffb300?style=for-the-badge" alt="Play Book One in your browser"></a>
 
-<img src="https://img.shields.io/badge/playable%20now-Book%20One%20v1.2.1-2ea44f?style=flat-square" alt="Playable now: Book One v1.2.1">
+<img src="https://img.shields.io/badge/playable%20now-Book%20One%20v1.2.2-2ea44f?style=flat-square" alt="Playable now: Book One v1.2.2">
 <img src="https://img.shields.io/badge/continues%20in-Book%20Two-1f6feb?style=flat-square" alt="Continues in Book Two">
 <img src="https://img.shields.io/badge/the%20saga-three%20books%2C%20all%20out-c8102e?style=flat-square" alt="The saga: three books, all out">
 <img src="https://img.shields.io/badge/code-MIT-2ea44f?style=flat-square" alt="Code licence: MIT">
@@ -30,9 +30,9 @@ No install, no account, no cost. Click and play.
 
 | Status | What |
 |---|---|
-| **Playable now** | **Eclipse Saga, Book One: The Black Sun (v1.2.1).** The whole first book: a story in four chapters told like film with spoken voices, two towns and four dungeons to walk through in 3D, battles with 3D heroes and monsters, quests, hunts, a dragon to raise, and questions on cybersecurity, maths and science built into the adventure. With the hero stories of Lyra and Ren. [Play it here.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/) |
-| **Also playable** | **Book Two: The Four Dark Suns (v1.2.1).** Where the story goes on. When Book One ends, one click continues in Book Two with the same party. [Play Book Two.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two). |
-| **Also playable** | **Book Three: The Sixth Element (v1.0.1).** Where the story ends, above the clouds. [Play Book Three.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three). |
+| **Playable now** | **Eclipse Saga, Book One: The Black Sun (v1.2.2).** The whole first book: a story in four chapters told like film with spoken voices, two towns and four dungeons to walk through in 3D, battles with 3D heroes and monsters, quests, hunts, a dragon to raise, and questions on cybersecurity, maths and science built into the adventure. With the hero stories of Lyra and Ren. [Play it here.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-One/) |
+| **Also playable** | **Book Two: The Four Dark Suns (v1.2.2).** Where the story goes on. When Book One ends, one click continues in Book Two with the same party. [Play Book Two.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Two/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Two). |
+| **Also playable** | **Book Three: The Sixth Element (v1.0.2).** Where the story ends, above the clouds. [Play Book Three.](https://jeffrey2leong.github.io/Eclipse-Saga-Book-Three/) Its pages are in [its own repository](https://github.com/jeffrey2leong/Eclipse-Saga-Book-Three). |
 
 ### The hero stories, in three lines
 

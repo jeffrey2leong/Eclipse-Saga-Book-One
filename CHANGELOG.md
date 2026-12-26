@@ -2,6 +2,13 @@
 
 Every launch of Eclipse Saga, Book One, newest first. Until v1.0.4 Book One lived in the [Games](https://github.com/jeffrey2leong/Games) repository; its history is kept here.
 
+## v1.2.2 A link to GitHub, 26 December 2026
+
+- The title screen has one quiet link at the bottom: "Source and more games on GitHub". It opens the main page in a new tab
+- When the book is finished, the same line reads "Enjoyed it? A star on GitHub is appreciated"
+- `LICENSE` is the plain MIT text now, so GitHub shows the licence by name. The note about the pictures and the sound files moved to `NOTICE.md`, with the same words
+- Nothing else changed: the game plays as before and old saves load
+
 ## v1.2.1 Names of our own, 25 December 2026
 
 Some words in the game were names known from other games. They have names of our own now. Only the words changed: every thing does what it did before.

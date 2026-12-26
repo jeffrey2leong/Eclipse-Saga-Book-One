@@ -205,7 +205,7 @@ async function showTitle() {
     (TEST_TOOLS ? '<button onclick="showFightSetup()">Fight Mode</button><button onclick="startRush()">Boss Rush</button>' : '') +
     '<button onclick="showHelp()">How to Play</button><button onclick="showStory()">The Story</button><button onclick="showTheatre()">Watch Story Scenes</button></div>' +
     (Store.beside ? '<button class="allBooks" onclick="allBooks()">All books</button>' : '') +   // only with the Windows launcher, when it has all the books side by side: back to its front page
-    '<div class="credit">A free game by Jeffrey Leong &middot; built with AI &middot; Book One: The Black Sun</div>';
+    '<div class="credit">A free game by Jeffrey Leong &middot; built with AI &middot; Book One: The Black Sun' + Travel.gitLine() + '</div>';
 }
 function allBooks() { location.href = new URL('../', location.href).href; }   // the front page of the launcher, one folder up (nothing is in play on the title screen, so nothing needs saving)
 function toTitle() { autosave(); showTitle(); }
